@@ -38,6 +38,8 @@ python tests/test_bewegungsbild.py
 python tests/test_wechselbild.py
 python tests/test_wandern.py
 python tests/test_stufen.py
+python tests/test_strom.py
+python tests/test_hoer.py
 python ab/tests/test_geschmack.py
 ```
 
